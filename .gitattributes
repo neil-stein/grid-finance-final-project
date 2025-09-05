@@ -1,0 +1,2 @@
+data/raw/ftg_final_project_data/Prices_MISO/DA_prices/*.csv filter=lfs diff=lfs merge=lfs -text
+data/raw/ftg_final_project_data/Prices_MISO/RT_prices/*.csv filter=lfs diff=lfs merge=lfs -text
